@@ -64,7 +64,7 @@
     "@eslint/eslintrc": "^3.3.1",
     "@internationalized/date": "^3.10.0",
     "@sveltejs/adapter-static": "^3.0.6",
-    "@sveltejs/kit": "^2.9.0",
+    "@sveltejs/kit": "^2.60.1",
     "@sveltejs/vite-plugin-svelte": "^5.0.0",
     "@tailwindcss/vite": "^4.1.17",
     "@tauri-apps/cli": "^2",
